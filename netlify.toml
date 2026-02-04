@@ -1,0 +1,11 @@
+[build]
+command = "npx next build"
+publish = ".next"
+
+[build.environment]
+NODE_VERSION = "20"
+NEXT_PUBLIC_SUPABASE_URL = "https://ikxafeyuynmfnxaqzzlm.supabase.co"
+NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlreGFmZXl1eW5tZm54YXF6emxtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjczMzQzNjAsImV4cCI6MjA4MjkxMDM2MH0.FXUPHTLKMdQYFCUNsWP9t1OomOcfXJ1e6IOL5N7HDDI"
+
+[[plugins]]
+package = "@netlify/plugin-nextjs"

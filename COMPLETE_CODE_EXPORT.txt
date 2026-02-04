@@ -1,0 +1,33 @@
+=============================================================================
+LEADFLOW CRM - COMPLETE SOURCE CODE EXPORT
+=============================================================================
+Next.js 15 + TypeScript + Supabase Full-Stack Business Management Application
+Generated: 2026-02-04
+Total Files: 124
+=============================================================================
+
+DIRECTORY STRUCTURE:
+├── src/
+│   ├── app/
+│   │   ├── (dashboard)/
+│   │   │   ├── dashboard/
+│   │   │   ├── forms/
+│   │   │   ├── leads/
+│   │   │   ├── pipeline/
+│   │   │   └── technician/
+│   │   ├── forms/[id]/embed/
+│   │   ├── login/
+│   │   ├── signup/
+│   │   └── forgot-password/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── providers/
+│   │   └── ui/
+│   ├── lib/
+│   ├── types/
+│   └── hooks/
+├── supabase/
+│   └── migrations/
+└── public/
+
+=============================================================================
